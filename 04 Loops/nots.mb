@@ -1,0 +1,115 @@
+ loops : loop is statment thet executes a set of statments till the conditon becoms false
+
+
+     Types of loops  :
+
+
+    1) while loop 
+
+    a) switch b) break c) countinue 
+
+
+    2) do while loop
+    3) for loop
+    4) nested for loop
+
+
+
+1) while loop : A while loop continues executing a block of code as
+ long as a specified condition is true.
+
+        syntax : while(){
+
+            //statment 
+        }
+
+
+a) switch :
+           syntax : switch(veriable){
+            case variable value1;
+            break;
+
+            case variable value1;
+            break;
+
+            case variable value1;
+            break;
+           }
+           defult;
+                //code to be exicuted
+
+
+b) break : to stop the loop completely
+
+        syntax: while( ){
+            condition ;
+            break;
+        }
+  
+
+c) countinue :to skip any itaretion
+
+            synatx : while( ){
+                condition;
+                countinue;
+            }
+
+d) verable scoping 
+
+
+while loop s :
+
+1)problem solving 1 : 1)print one 100 in progrem
+                      2) print 100 to 1 in progrem
+                      3)print a progrem only even numbers
+                      4) prin a progrem only odd numbers
+
+2)problem solving 2 : 1)sum of 1 to 100 
+                      2)x power y (only positive y)
+                      3)print digit of  a number
+                      4)sum of a digit of number
+
+3)problem solving 3 : 1)reverse a number 
+                      2)pelindrome
+                      3)peime number
+
+
+2)  do while : do while loop is excutes atleast once. even if the condition is not satisified
+
+    syntex: do{
+                // stetment 
+            }while(condition)
+
+
+
+3) for loop :
+
+    for loop is used when i know how meny iteration to be run
+
+
+    syntex : for(initialization ; condition ; incre/decre){
+
+        //statments
+    }
+
+
+initialization = a = 0; 
+
+coondition = true / false;
+
+incre/drcre  : i++
+
+        i--,i+=2, i-=2,i*=2,ets; 
+
+nested for loop : 
+
+syntex  : for(initialization; condition;incre/decre){
+
+                for(initialization;condition;incre/decre){
+                       //statment 
+                }
+                
+                    // statment 
+         } 
+
+
